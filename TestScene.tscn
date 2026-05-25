@@ -1,0 +1,8 @@
+[gd_scene format=3 uid="uid://0y7chobjgh47"]
+
+[ext_resource type="Script" uid="uid://bkvygmab52rrk" path="res://TestScene.cs" id="1_mncer"]
+[ext_resource type="Resource" uid="uid://b0ievjm0a6gyh" path="res://TestDialogue.dialogue" id="2_cguwc"]
+
+[node name="TestScene" type="Node3D" unique_id=2138714501]
+script = ExtResource("1_mncer")
+DialogueResource = ExtResource("2_cguwc")

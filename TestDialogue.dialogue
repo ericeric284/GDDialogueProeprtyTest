@@ -1,0 +1,9 @@
+~ start
+Minimal repro for DialogueManager.ResolveThingConstant Bug
+
+Case A (should pass): direct field declared on runtime type
+{{MyGlobal.GetReproChildNode().ChildField}}
+
+Case B (bug - should also pass but currently throws): inherited field declared on base type
+{{MyGlobal.GetReproChildNode().InheritedField}}
+=> END
